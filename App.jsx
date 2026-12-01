@@ -79,7 +79,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/nnlecointraining/30min", whatsapp: "96170809046",
   },
   {
-    id: "s_caroline", order: 12, categoryIds: ["c6", "c8"], active: false, icon: "palette",
+    id: "s_caroline", order: 13, categoryIds: ["c6", "c8"], active: false, icon: "palette",
     name_en: "Caroline Nour", name_ar: "كارولين نور",
     title_en: "Art Therapist, Jungian & NLP Coach", title_ar: "معالجة بالفن، مدرّبة يونغية و NLP",
     bio_en: "Art therapy practitioner, Neurographic trainer, Jungian coach, and NLP Master Practitioner.",
@@ -207,6 +207,19 @@ const DEFAULT_SPECIALISTS = [
     expertise_ar: "الإرشاد الأسري والزواجي، كوتشينغ الصحة والعافية، الصحة النفسية، التربية الإيجابية، دمج ذوي الإعاقة، مسرح Playback، مجموعات الدعم",
     price: "Contact for pricing", credentials_en: "Advanced Family & Marriage Counselor (American and Canadian board); Playback Practitioner (Joe Salas); Transcendent Coach (Coach Circle Academy, ICF); Health Management & Quality Diploma (GATES); Art Therapy certificate; MHPSS Diploma (AUB)", credentials_ar: "مرشدة أسرية وزوجية متقدمة (مجلس أمريكي وكندي)؛ ممارِسة Playback (Joe Salas)؛ كوتش Transcendent (Coach Circle Academy، ICF)؛ دبلوم إدارة الصحة والجودة (GATES)؛ شهادة في العلاج بالفن؛ دبلوم MHPSS (الجامعة الأمريكية في بيروت)",
     calendly: "https://calendly.com/mina-elsyelias/new-meeting", whatsapp: "9613138272",
+  },
+  {
+    id: "s_rebecca", order: 12, categoryIds: ["c3"], active: true, icon: "messages",
+    name_en: "Rebecca Habchi", name_ar: "ريبيكا حبشي",
+    title_en: "Family & Marriage Therapist · Family Listening & Support", title_ar: "معالجة أسرية وزوجية · إصغاء ودعم أسري",
+    bio_en: "Specialist in family and marriage therapy and in family listening and support, with a background in theology and education. Teacher, speaker and consultant.",
+    bio_ar: "مختصة في العلاج الأسري والزوجي وفي الإصغاء والدعم الأسري، بخلفية في اللاهوت والتربية. معلّمة ومتحدثة ومستشارة.",
+    location_en: "Online", location_ar: "أونلاين",
+    mode: "online", languages: "AR",
+    expertise_en: "Family & Marriage Therapy, Family Listening & Support, Theology, Education, Teaching, Speaking, Consulting",
+    expertise_ar: "العلاج الأسري والزوجي، الإصغاء والدعم الأسري، اللاهوت، التربية، التعليم، المحاضرات، الاستشارات",
+    price: "Contact for pricing", credentials_en: "Theology; Education", credentials_ar: "اللاهوت؛ التربية",
+    calendly: "https://calendly.com/rebeccahabchi3/30min", whatsapp: "96181972528",
   },
 ];
 
