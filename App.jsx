@@ -79,7 +79,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/nnlecointraining/30min", whatsapp: "96170809046",
   },
   {
-    id: "s_caroline", order: 13, categoryIds: ["c6", "c8"], active: false, icon: "palette",
+    id: "s_caroline", order: 14, categoryIds: ["c6", "c8"], active: false, icon: "palette",
     name_en: "Caroline Nour", name_ar: "كارولين نور",
     title_en: "Art Therapist, Jungian & NLP Coach", title_ar: "معالجة بالفن، مدرّبة يونغية و NLP",
     bio_en: "Art therapy practitioner, Neurographic trainer, Jungian coach, and NLP Master Practitioner.",
@@ -220,6 +220,19 @@ const DEFAULT_SPECIALISTS = [
     expertise_ar: "المرافقة الأسرية والزوجية، الإصغاء والدعم الأسري، اللاهوت، التربية، التعليم، المحاضرات، الاستشارات",
     price: "Contact for pricing", credentials_en: "Theology; Education", credentials_ar: "اللاهوت؛ التربية",
     calendly: "https://calendly.com/rebeccahabchi3/30min", whatsapp: "96181972528",
+  },
+  {
+    id: "s_pierre", order: 13, categoryIds: ["c3", "c8"], active: true, icon: "heart",
+    name_en: "Pierre Al Kallas", name_ar: "بيار الكلاس",
+    title_en: "Couples & Relationship Specialist · Professional Mediator", title_ar: "مختص في العلاقات الزوجية · وسيط محترف",
+    bio_en: "A Couples & Relationship Specialist, Certified Mediator and Executive Coach with over 15 years of experience in relational development, conflict resolution and personal growth. Experienced in coaching, mediation and facilitating workshops for couples, families, individuals and community groups. Extensive experience working with local and international NGOs in community development, capacity building and personal empowerment. Combines expertise in counselling, mediation, theology and coaching with Christian values to strengthen relationships and promote family well-being.",
+    bio_ar: "مختص في العلاقات الزوجية ووسيط معتمد وكوتش تنفيذي، بخبرة تفوق 15 سنة في تطوير العلاقات وحل النزاعات والنمو الشخصي. لديه خبرة في الكوتشينغ والوساطة وإدارة ورشات العمل للأزواج والعائلات والأفراد والمجموعات المجتمعية. خبرة واسعة في العمل مع منظمات غير حكومية محلية ودولية في التنمية المجتمعية وبناء القدرات والتمكين الشخصي. يجمع بين الإرشاد والوساطة واللاهوت والكوتشينغ مع القيم المسيحية لتقوية العلاقات ودعم رفاه الأسرة.",
+    location_en: "Online · In person", location_ar: "أونلاين · حضوري",
+    mode: "both", languages: "AR",
+    expertise_en: "Couples & Relationships, Mediation & Conflict Resolution, Executive Coaching, Family Well-being, Workshops & Facilitation, Theology",
+    expertise_ar: "العلاقات الزوجية، الوساطة وحل النزاعات، الكوتشينغ التنفيذي، رفاه الأسرة، ورشات العمل والتيسير، اللاهوت",
+    price: "Contact for pricing", credentials_en: "Couple & Family Counselling; Certified Mediator; Master's in Islamic-Christian Relations; Executive Coach; Theology; Trainer & Facilitator", credentials_ar: "إرشاد الأزواج والعائلات؛ وسيط معتمد؛ ماستر في العلاقات الإسلامية المسيحية؛ كوتش تنفيذي؛ لاهوت؛ مدرّب وميسّر",
+    calendly: "https://calendly.com/pierre_kallas/30min", whatsapp: "9613778576",
   },
 ];
 
