@@ -92,7 +92,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/cncarolinenour/30min", whatsapp: "96178934436",
   },
   {
-    id: "s_hanady", order: 8, categoryIds: ["c5", "c4"], active: true, icon: "puzzle",
+    id: "s_hanady", order: 10, categoryIds: ["c5", "c4"], active: true, icon: "puzzle",
     name_en: "Hanady Abou Meghli", name_ar: "هنادي أبو مغلي",
     title_en: "Early Childhood · Teen & Adolescent · Family", title_ar: "الطفولة المبكرة · المراهقين · العائلة",
     bio_en: "Specialist in special education, behavioral intervention, child & adolescent mental health, and family guidance.",
@@ -105,7 +105,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/hanadi-kronful/30min", whatsapp: "96170005833",
   },
   {
-    id: "s_rajaa", order: 9, categoryIds: ["c3", "c8"], active: true, icon: "messages",
+    id: "s_rajaa", order: 11, categoryIds: ["c3", "c8"], active: true, icon: "messages",
     name_en: "Rajaa Khalil", name_ar: "رجاء خليل",
     title_en: "Family & Social Counselor, NLP Master Practitioner", title_ar: "مستشارة أسرية واجتماعية، ممارِسة NLP معتمدة",
     bio_en: "Family and social counselor specializing in family relationships, parenting, and emotional wellbeing. NLP Master Practitioner.",
@@ -131,7 +131,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/yarawehbe02/45min", whatsapp: "96171946259",
   },
   {
-    id: "s_zaynab", order: 10, categoryIds: ["c8", "c3"], active: true, icon: "heartpulse",
+    id: "s_zaynab", order: 12, categoryIds: ["c8", "c3"], active: true, icon: "heartpulse",
     name_en: "Zaynab Sowaydan", name_ar: "زينب سويدان",
     title_en: "Life & Fitness Coach · CBT · NLP & PEAT", title_ar: "كوتش حياة ولياقة · CBT · NLP وPEAT",
     bio_en: "Life & Fitness Coach and CBT Practitioner, NLP and PEAT Master Practitioner, with training in family and marriage guidance. Supports individuals and couples in building healthier habits, shifting limiting thought patterns, and creating lasting change in their relationships and daily lives. Sessions are practical, structured, and tailored to each person's goals.",
@@ -144,7 +144,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/zedzed281181/session", whatsapp: "96170959875",
   },
   {
-    id: "s_ibtihal", order: 11, categoryIds: ["c8", "c3"], active: true, icon: "heart",
+    id: "s_ibtihal", order: 13, categoryIds: ["c8", "c3"], active: true, icon: "heart",
     name_en: "Ibtihal Al-Musawi", name_ar: "ابتهال الموسوي",
     title_en: "Clinical Psychology Master's Student · Life Coach · Family & Marriage Guide", title_ar: "طالبة ماجستير علم نفس إكلينيكي · لايف كوتش · مرشدة أسرية وزوجية",
     bio_en: "Currently completing her Master's in Clinical Psychology, internationally certified Life Coach and trainer, and Family & Marriage Guide trained at NovaVision Academy. Supports individuals and couples in understanding themselves, strengthening their relationships and building a more balanced daily life. Sessions are offered in Arabic, online, from anywhere.",
@@ -209,7 +209,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/mina-elsyelias/new-meeting", whatsapp: "9613138272",
   },
   {
-    id: "s_rebecca", order: 12, categoryIds: ["c3"], active: true, icon: "messages",
+    id: "s_rebecca", order: 9, categoryIds: ["c3"], active: true, icon: "messages",
     name_en: "Rebecca Habchi", name_ar: "ريبيكا حبشي",
     title_en: "Family & Marriage Accompaniment · Family Listening & Support", title_ar: "مرافقة أسرية وزوجية · إصغاء ودعم أسري",
     bio_en: "Specialist in family and marriage accompaniment and in family listening and support, with a background in theology and education. Teacher, speaker and consultant.",
@@ -222,7 +222,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/rebeccahabchi3/30min", whatsapp: "96181972528",
   },
   {
-    id: "s_pierre", order: 13, categoryIds: ["c3", "c8"], active: true, icon: "heart",
+    id: "s_pierre", order: 8, categoryIds: ["c3", "c8"], active: true, icon: "heart",
     name_en: "Pierre Al Kallas", name_ar: "بيار الكلاس",
     title_en: "Couples & Relationship Specialist · Professional Mediator", title_ar: "مختص في العلاقات الزوجية · وسيط محترف",
     bio_en: "A Couples & Relationship Specialist, Certified Mediator and Executive Coach with over 15 years of experience in relational development, conflict resolution and personal growth. Experienced in coaching, mediation and facilitating workshops for couples, families, individuals and community groups. Extensive experience working with local and international NGOs in community development, capacity building and personal empowerment. Combines expertise in counselling, mediation, theology and coaching with Christian values to strengthen relationships and promote family well-being.",
