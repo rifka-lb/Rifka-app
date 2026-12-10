@@ -79,7 +79,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/nnlecointraining/30min", whatsapp: "96170809046",
   },
   {
-    id: "s_caroline", order: 14, categoryIds: ["c6", "c8"], active: false, icon: "palette",
+    id: "s_caroline", order: 15, categoryIds: ["c6", "c8"], active: false, icon: "palette",
     name_en: "Caroline Nour", name_ar: "كارولين نور",
     title_en: "Art Therapist, Jungian & NLP Coach", title_ar: "معالجة بالفن، مدرّبة يونغية و NLP",
     bio_en: "Art therapy practitioner, Neurographic trainer, Jungian coach, and NLP Master Practitioner.",
@@ -92,7 +92,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/cncarolinenour/30min", whatsapp: "96178934436",
   },
   {
-    id: "s_hanady", order: 10, categoryIds: ["c5", "c4"], active: true, icon: "puzzle",
+    id: "s_hanady", order: 11, categoryIds: ["c5", "c4"], active: true, icon: "puzzle",
     name_en: "Hanady Abou Meghli", name_ar: "هنادي أبو مغلي",
     title_en: "Early Childhood · Teen & Adolescent · Family", title_ar: "الطفولة المبكرة · المراهقين · العائلة",
     bio_en: "Specialist in special education, behavioral intervention, child & adolescent mental health, and family guidance.",
@@ -105,7 +105,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/hanadi-kronful/30min", whatsapp: "96170005833",
   },
   {
-    id: "s_rajaa", order: 11, categoryIds: ["c3", "c8"], active: true, icon: "messages",
+    id: "s_rajaa", order: 12, categoryIds: ["c3", "c8"], active: true, icon: "messages",
     name_en: "Rajaa Khalil", name_ar: "رجاء خليل",
     title_en: "Family & Social Counselor, NLP Master Practitioner", title_ar: "مستشارة أسرية واجتماعية، ممارِسة NLP معتمدة",
     bio_en: "Family and social counselor specializing in family relationships, parenting, and emotional wellbeing. NLP Master Practitioner.",
@@ -131,7 +131,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/yarawehbe02/45min", whatsapp: "96171946259",
   },
   {
-    id: "s_zaynab", order: 12, categoryIds: ["c8", "c3"], active: true, icon: "heartpulse",
+    id: "s_zaynab", order: 13, categoryIds: ["c8", "c3"], active: true, icon: "heartpulse",
     name_en: "Zaynab Sowaydan", name_ar: "زينب سويدان",
     title_en: "Life & Fitness Coach · CBT · NLP & PEAT", title_ar: "كوتش حياة ولياقة · CBT · NLP وPEAT",
     bio_en: "Life & Fitness Coach and CBT Practitioner, NLP and PEAT Master Practitioner, with training in family and marriage guidance. Supports individuals and couples in building healthier habits, shifting limiting thought patterns, and creating lasting change in their relationships and daily lives. Sessions are practical, structured, and tailored to each person's goals.",
@@ -144,7 +144,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/zedzed281181/session", whatsapp: "96170959875",
   },
   {
-    id: "s_ibtihal", order: 13, categoryIds: ["c8", "c3"], active: true, icon: "heart",
+    id: "s_ibtihal", order: 14, categoryIds: ["c8", "c3"], active: true, icon: "heart",
     name_en: "Ibtihal Al-Musawi", name_ar: "ابتهال الموسوي",
     title_en: "Clinical Psychology Master's Student · Life Coach · Family & Marriage Guide", title_ar: "طالبة ماجستير علم نفس إكلينيكي · لايف كوتش · مرشدة أسرية وزوجية",
     bio_en: "Currently completing her Master's in Clinical Psychology, internationally certified Life Coach and trainer, and Family & Marriage Guide trained at NovaVision Academy. Supports individuals and couples in understanding themselves, strengthening their relationships and building a more balanced daily life. Sessions are offered in Arabic, online, from anywhere.",
@@ -183,7 +183,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/perlaelachkar/new-meeting", whatsapp: "96171529124",
   },
   {
-    id: "s_hanadi_chaya", order: 8, categoryIds: ["c3", "c8"], active: true, icon: "messages",
+    id: "s_hanadi_chaya", order: 9, categoryIds: ["c3", "c8"], active: true, icon: "messages",
     name_en: "Hanadi Chaya", name_ar: "هنادي شيا",
     title_en: "Family & Marriage Guidance Practitioner · NLP Master Practitioner", title_ar: "ممارِسة إرشاد أسري وزوجي · ممارِسة NLP ماستر",
     bio_en: "Specialized in family guidance, marital relationships, parenting and personal development. Supports individuals, couples and families in understanding emotional patterns, strengthening relationships, fostering emotional awareness and building meaningful connections through a compassionate and practical approach.",
@@ -196,7 +196,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/hanadi-chaya/session", whatsapp: "96170786853",
   },
   {
-    id: "s_elsy", order: 9, categoryIds: ["c3", "c8"], active: true, icon: "heart",
+    id: "s_elsy", order: 10, categoryIds: ["c3", "c8"], active: true, icon: "heart",
     name_en: "Elsy Mina", name_ar: "السي مينا",
     title_en: "Health Social Worker · Marriage & Family Counselor · Health & Wellness Coach", title_ar: "أخصائية اجتماعية صحية · مرشدة أسرية وزوجية · كوتش صحة وعافية",
     bio_en: "Health and social work professional with 12+ years of experience in international NGOs, specializing in mental health, health inclusion, disability inclusion, and health management and quality. An experienced trainer, mentor and capacity-building facilitator, developing curricula and training programs in health, mental health, positive parenting and personal development. Trained in Social Theatre (Playback), Drama Therapy, Art Therapy, Peer Support Groups and Emotional Support Groups, with expertise in supporting vulnerable children, families and communities.",
@@ -220,6 +220,19 @@ const DEFAULT_SPECIALISTS = [
     expertise_ar: "المرافقة الأسرية والزوجية، الإصغاء والدعم الأسري، اللاهوت، التربية، التعليم، المحاضرات، الاستشارات",
     price: "Contact for pricing", credentials_en: "Theology; Education", credentials_ar: "اللاهوت؛ التربية",
     calendly: "https://calendly.com/rebeccahabchi3/30min", whatsapp: "96181972528",
+  },
+  {
+    id: "s_reem", order: 8, categoryIds: ["c3", "c8"], active: true, icon: "heart",
+    name_en: "Reem Arabi", name_ar: "ريم عربي",
+    title_en: "Family & Relationship Counselor · NGNLP Master Practitioner · Certified Professional Trainer", title_ar: "مستشارة أسرية وعلاقات زوجية · NGNLP Master Practitioner · مدرّبة محترفة معتمدة",
+    bio_en: "I am a Family & Relationship Counselor, and NGNLP Master Practitioner. I offer Arabic sessions in a respectful, compassionate space, helping clients understand the concerns they bring and identify practical steps that fit their lives.\n\nMy vision: I believe each of us needs to be the most important person in our own life: to understand ourselves, care for our growth, and take responsibility for our choices. I believe meaningful change begins within. As I develop self-awareness and continue to grow, I change how I communicate, set boundaries, and show up in my relationships. The work I do within myself can create a positive impact in the relationships and family around me.",
+    bio_ar: "مستشارة أسرية وعلاقات زوجية، وممارِسة في البرمجة اللغوية العصبية للجيل الجديد. أقدّم جلسات باللغة العربية ضمن مساحة داعمة ومحترمة، وأساعد الأشخاص على فهم التحديات التي يواجهونها واكتشاف خطوات عملية تناسب حياتهم.\n\nرؤيتي: أؤمن بأن علينا أن نكون في مقدّمة اهتمامنا بحياتنا: أن نفهم ذواتنا، ونهتمّ بنموّنا، ونتحمّل مسؤولية اختياراتنا. أؤمن بأن التغيير الحقيقي يبدأ من الداخل. فكلما ازداد وعيي بذاتي واستثمرت في نموّي، تغيّرت طريقة تواصلي، ووضع حدودي، وحضوري في علاقاتي. والعمل الذي أقوم به على نفسي يمكن أن يترك أثرًا إيجابيًا في علاقاتي وأسرتي.",
+    location_en: "Online via Zoom", location_ar: "أونلاين عبر Zoom",
+    mode: "online", languages: "AR",
+    expertise_en: "Individuals: self-awareness, personal development, boundaries; Couples: communication, recurring disagreements, needs and expectations; Families: communication, changing roles, parent–child challenges, family transitions",
+    expertise_ar: "الأفراد: الوعي بالذات والتطوير الشخصي وتقوية الحدود؛ الأزواج: التواصل والخلافات المتكررة والاحتياجات والتوقعات؛ العائلات: التواصل وتغيّر الأدوار وتحديات الأهل والأبناء والانتقالات الأسرية",
+    price: "Contact for pricing", credentials_en: "Family & Relationship Counselor Diploma (American/Canadian Board); NGNLP Master Practitioner (New Generation NLP, London); Certified Professional Trainer (CPD)", credentials_ar: "دبلوم مستشار أسري وعلاقات (American/Canadian Board)؛ NGNLP Master Practitioner (New Generation NLP، لندن)؛ مدرّبة محترفة معتمدة (CPD)",
+    calendly: "https://calendly.com/moumaayman/30min", whatsapp: "96170814996",
   },
   {
     id: "s_pierre", order: 6, categoryIds: ["c3", "c8"], active: true, icon: "heart",
