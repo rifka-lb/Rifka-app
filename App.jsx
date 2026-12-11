@@ -232,7 +232,7 @@ const DEFAULT_SPECIALISTS = [
     expertise_en: "Self-awareness, Personal development, Boundaries, Couples communication, Family relationships",
     expertise_ar: "الوعي بالذات، التطوير الشخصي، تقوية الحدود، تواصل الأزواج، العلاقات الأسرية",
     price: "Contact for pricing", credentials_en: "Family & Relationship Counselor Diploma (American/Canadian Board); NGNLP Master Practitioner (New Generation NLP, London); Certified Professional Trainer (CPD)", credentials_ar: "دبلوم مستشار أسري وعلاقات؛ شهادة NGNLP Master Practitioner من New Generation NLP في لندن؛ مدرّبة محترفة معتمدة من CPD",
-    calendly: "https://calendly.com/moumaayman/30min", whatsapp: "96170814996",
+    calendly: "https://calendly.com/moumaayman/30min", whatsapp: "96170814997",
   },
   {
     id: "s_pierre", order: 6, categoryIds: ["c3", "c8"], active: true, icon: "heart",
