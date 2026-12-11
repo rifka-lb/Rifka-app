@@ -362,11 +362,12 @@ function useStore() {
         if (s.status === "fulfilled" && s.value) {
           const parsed = JSON.parse(s.value.value);
           const defById = new Map(DEFAULT_SPECIALISTS.map((d) => [d.id, d]));
-          const stored = parsed.map((x) => (defById.has(x.id) ? { ...x, active: defById.get(x.id).active, order: defById.get(x.id).order } : x));
+          const SYNC = ["active","order","categoryIds","icon","name_en","name_ar","title_en","title_ar","bio_en","bio_ar","location_en","location_ar","mode","languages","expertise_en","expertise_ar","credentials_en","credentials_ar","calendly","whatsapp"];
+          const stored = parsed.map((x) => { const d = defById.get(x.id); if (!d) return x; const y = { ...x }; SYNC.forEach((k) => { if (d[k] !== undefined) y[k] = d[k]; }); return y; });
           const have = new Set(stored.map((x) => x.id));
           const added = DEFAULT_SPECIALISTS.filter((d) => !have.has(d.id));
           const merged = added.length ? [...stored, ...added] : stored;
-          const changed = added.length > 0 || stored.some((x, i) => x.active !== parsed[i].active || x.order !== parsed[i].order);
+          const changed = added.length > 0 || stored.some((x, i) => JSON.stringify(x) !== JSON.stringify(parsed[i]));
           setSpecialists(merged);
           if (changed) { try { await window.storage.set("rifka_specialists_v2", JSON.stringify(merged), true); } catch (e) { console.error(e); } }
         }
