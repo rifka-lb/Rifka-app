@@ -209,7 +209,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/mina-elsyelias/new-meeting", whatsapp: "9613138272",
   },
   {
-    id: "s_rebecca", order: 3, categoryIds: ["c3"], active: true, icon: "messages",
+    id: "s_rebecca", order: 4, categoryIds: ["c3"], active: true, icon: "messages",
     name_en: "Rebecca Habchi", name_ar: "ريبيكا حبشي",
     title_en: "Family & Marriage Accompaniment · Family Listening & Support", title_ar: "مرافقة أسرية وزوجية · إصغاء ودعم أسري",
     bio_en: "Specialist in family and marriage accompaniment and in family listening and support, with a background in theology and education. Teacher, speaker and consultant.",
@@ -248,7 +248,7 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/moumaayman/30min", whatsapp: "96170814997",
   },
   {
-    id: "s_pierre", order: 2, categoryIds: ["c3", "c8"], active: true, icon: "heart",
+    id: "s_pierre", order: 3, categoryIds: ["c3", "c8"], active: true, icon: "heart",
     name_en: "Pierre Al Kallas", name_ar: "بيار الكلاس",
     title_en: "Couples & Relationship Specialist · Professional Mediator", title_ar: "مختص في العلاقات الزوجية · وسيط محترف",
     bio_en: "A Couples & Relationship Specialist, Certified Mediator and Executive Coach with over 15 years of experience in relational development, conflict resolution and personal growth. Experienced in coaching, mediation and facilitating workshops for couples, families, individuals and community groups. Extensive experience working with local and international NGOs in community development, capacity building and personal empowerment. Combines expertise in counselling, mediation, theology and coaching with Christian values to strengthen relationships and promote family well-being.",
