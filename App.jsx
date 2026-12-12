@@ -248,6 +248,19 @@ const DEFAULT_SPECIALISTS = [
     calendly: "https://calendly.com/moumaayman/30min", whatsapp: "96170814997",
   },
   {
+    id: "s_tony", order: 2, categoryIds: ["c3", "c8"], active: true, icon: "heart",
+    name_en: "Tony Salloum", name_ar: "طوني سلّوم",
+    title_en: "Family Counselor · Family & Couple Mediator · Certified Life & Family Coach", title_ar: "مرشد أسري · وسيط أسري وزوجي · كوتش حياة وأسرة معتمد دولياً",
+    bio_en: "I work with individuals, couples, and families to help them understand the challenges they face, strengthen self-awareness, discover themselves, and restore inner peace for individuals and families, improve communication, develop human and family relationships, and manage conflicts and disagreements constructively.\n\nI rely on a range of professional approaches and tools to build more conscious, balanced, and stable human and family relationships, contributing to the enhancement of individual, family, and community well-being.",
+    bio_ar: "أعمل مع الأفراد والأزواج والعائلات لمساعدتهم على فهم التحديات التي يواجهونها، وتقوية الوعي بالذات واكتشافها، واستعادة السلام الداخلي للأفراد والعائلات، وتحسين التواصل، وتطوير العلاقات الإنسانية والأسرية، وإدارة الخلافات والنزاعات بشكل بنّاء.\n\nأعتمد مجموعة من المقاربات والأدوات المهنية لبناء علاقات إنسانية وأسرية أكثر وعيًا وتوازنًا واستقرارًا، بما يسهم في تعزيز رفاه الفرد والأسرة والمجتمع.",
+    location_en: "Bsalim - Mezher · Online", location_ar: "بصاليم - مزهر · أونلاين",
+    mode: "both", languages: "AR, EN, FR",
+    expertise_en: "Family & Marital Mediation, Family Listening & Accompaniment, Family Counseling, Couple Communication, Family Conflict Resolution, Life & Family Coaching, NLP, Co-Parenting Coaching",
+    expertise_ar: "الوساطة الأسرية والزوجية، الإصغاء والمرافقة الأسرية، الإرشاد الأسري، التواصل بين الأزواج، حل النزاعات الأسرية، كوتشينغ الحياة والأسرة، البرمجة اللغوية العصبية، كوتشينغ التربية المشتركة",
+    price: "Contact for pricing", credentials_en: "Internationally Certified Life Coach & Family Coach; Family & Couple Mediator; Family Counselor", credentials_ar: "كوتش حياة وأسرة معتمد دولياً؛ وسيط أسري وزوجي؛ مرشد أسري",
+    calendly: "", whatsapp: "96171976518",
+  },
+  {
     id: "s_pierre", order: 3, categoryIds: ["c3", "c8"], active: true, icon: "heart",
     name_en: "Pierre Al Kallas", name_ar: "بيار الكلاس",
     title_en: "Couples & Relationship Specialist · Professional Mediator", title_ar: "مختص في العلاقات الزوجية · وسيط محترف",
@@ -698,7 +711,7 @@ function SpecialistView({ t, lang, sp, onBack, BackIcon, onBook, onWhatsapp, cat
         </div>
 
         <div className="flex flex-col sm:flex-row gap-3 mb-8">
-          <Button onClick={onBook} className="flex-1"><Calendar size={16} /> {t.bookAppointment}</Button>
+          {sp.calendly && <Button onClick={onBook} className="flex-1"><Calendar size={16} /> {t.bookAppointment}</Button>}
           <Button onClick={onWhatsapp} variant="whatsapp" className="flex-1"><MessageCircle size={16} /> {t.contactWhatsapp}</Button>
         </div>
 
